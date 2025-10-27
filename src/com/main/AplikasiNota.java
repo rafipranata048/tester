@@ -9,8 +9,6 @@ import java.util.*;
 public class AplikasiNota {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-
-        // Daftar menu makanan & minuman
         List<Menu> daftarMenu = new ArrayList<>();
         daftarMenu.add(new Menu("Nasi Goreng", 25000));
         daftarMenu.add(new Menu("Mie Ayam", 20000));
@@ -19,6 +17,7 @@ public class AplikasiNota {
         daftarMenu.add(new Menu("Jus Jeruk", 8000));
         daftarMenu.add(new Menu("Sate Ayam", 35000));
         daftarMenu.add(new Menu("Kopi Hitam", 10000));
+
 
         System.out.print("Masukkan nama pelanggan: ");
         String nama = input.nextLine();
@@ -40,6 +39,7 @@ public class AplikasiNota {
             nota.tambahPesanan(new Pesanan(menuDipilih, jumlah));
 
             System.out.print("Tambah pesanan lagi? (y/n): ");
+            System.out.println("test");
             String jawaban = input.next();
             lanjut = jawaban.equalsIgnoreCase("y");
         }
